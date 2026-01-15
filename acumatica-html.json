@@ -1,0 +1,28 @@
+{
+	"version": 1.1,
+	"tags": [
+		{
+			"name": "qp-address-lookup",
+			"description": "An Address Lookup button is a control that a user can click to search for addresses that are available in the entered records. ",
+			"attributes": [
+				{
+					"name": "id",
+					"description": "An ID of a address lookup in HTML consists of three parts: the addressLookup prefix, the location of the Address Lookup button, and the semantic name separated with a dash."
+				},
+				{
+					"name": "view.bind",
+					"description": "Provide view which binds the address"
+				}
+			]
+		},
+		{
+			"name": "qp-button",
+			"description": " A button is a control that users can interact with to trigger an action or execute a command. You do not need to manually add the standard buttons to the form toolbar of an Acumatica ERP form. \n The buttons representing actions that are available on the form toolbar are added automatically to the form. For details about adding button to various parts of the form, see Button: Configuration.",
+			"attributes": [
+				{
+					"name": "id"
+				}
+			]
+		}
+	]
+}
